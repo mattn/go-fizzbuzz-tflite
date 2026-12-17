@@ -1,5 +1,11 @@
 # go-fizzbuzz-tflite
 
+> **This repository is archived.** TensorFlow Lite has been succeeded by
+> LiteRT, and this project now lives on as
+> [go-fizzbuzz-litert](https://github.com/mattn/go-fizzbuzz-litert), which runs the
+> same model with [go-litert](https://github.com/mattn/go-litert) and
+> builds without cgo.
+
 FizzBuzz powered by a neural network, in Go only.
 
 This repository trains a TensorFlow Lite model in pure Go and runs it with
